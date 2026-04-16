@@ -1,0 +1,4 @@
+
+1. 访问 Pandoc 官方下载页面： https://pandoc.org/installing.html
+2. 下载 Windows 版本的安装包（ .msi 格式）并双击安装。
+3. 安装完成后，重新运行 python main.py 即可正常使用。
